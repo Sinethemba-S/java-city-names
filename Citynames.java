@@ -8,7 +8,7 @@ import java.util.Arrays;
 
 /**
  *
- * @author BCSambo
+ * @author STSambo
  */
 public class Citynames {
 
